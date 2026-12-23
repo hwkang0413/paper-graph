@@ -1,0 +1,586 @@
+{
+  "papers": [
+    {
+      "prefix": "01",
+      "referenceCount": 17,
+      "title": "Reducing the Dimensionality of Data with Neural Networks",
+      "year": 2006,
+      "firstAuthor": "Hinton",
+      "lastAuthor": "Salakhutdinov",
+      "authorCount": 2
+    },
+    {
+      "prefix": "02",
+      "referenceCount": 17,
+      "title": "Auto-Encoding Variational Bayes",
+      "year": 2013,
+      "firstAuthor": "Kingma",
+      "lastAuthor": "Welling",
+      "authorCount": 2
+    },
+    {
+      "prefix": "03",
+      "referenceCount": 31,
+      "title": "Generative Adversarial Nets",
+      "year": 2014,
+      "firstAuthor": "Goodfellow",
+      "lastAuthor": "Bengio",
+      "authorCount": 8
+    },
+    {
+      "prefix": "04",
+      "referenceCount": 40,
+      "title": "Attention Is All You Need",
+      "year": 2017,
+      "firstAuthor": "Vaswani",
+      "lastAuthor": "Polosukhin",
+      "authorCount": 8
+    },
+    {
+      "prefix": "05",
+      "referenceCount": 42,
+      "title": "Neural Discrete Representation Learning",
+      "year": 2017,
+      "firstAuthor": "Oord",
+      "lastAuthor": "Kavukcuoglu",
+      "authorCount": 3
+    },
+    {
+      "prefix": "06",
+      "referenceCount": 144,
+      "title": "Language Models are Few-Shot Learners",
+      "year": 2020,
+      "firstAuthor": "Brown",
+      "lastAuthor": "Amodei",
+      "authorCount": 31
+    },
+    {
+      "prefix": "07",
+      "referenceCount": 72,
+      "title": "Denoising Diffusion Probabilistic Models",
+      "year": 2020,
+      "firstAuthor": "Ho",
+      "lastAuthor": "Abbeel",
+      "authorCount": 3
+    },
+    {
+      "prefix": "08",
+      "referenceCount": 211,
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "year": 2021,
+      "firstAuthor": "Radford",
+      "lastAuthor": "Sutskever",
+      "authorCount": 12
+    },
+    {
+      "prefix": "09",
+      "referenceCount": 109,
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "year": 2021,
+      "firstAuthor": "Rombach",
+      "lastAuthor": "Ommer",
+      "authorCount": 5
+    },
+    {
+      "prefix": "10",
+      "referenceCount": 91,
+      "title": "Training language models to follow instructions with human feedback",
+      "year": 2022,
+      "firstAuthor": "Ouyang",
+      "lastAuthor": "Lowe",
+      "authorCount": 20
+    }
+  ],
+  "references": [
+    {
+      "id": "01#1",
+      "rawText": "2. D. DeMers, G. Cottrell, Advances in Neural Information Processing Systems 5 (Morgan Kaufmann, San Mateo, CA, 1993), pp. 580–587.",
+      "title": null,
+      "firstAuthor": "DeMers",
+      "year": 1993,
+      "authorCount": 2
+    },
+    {
+      "id": "01#3",
+      "rawText": "4. N. Kambhatla, T. Leen, Neural Comput. 9, 1493 (1997).",
+      "title": null,
+      "firstAuthor": "Kambhatla",
+      "year": 1997,
+      "authorCount": 2
+    },
+    {
+      "id": "01#4",
+      "rawText": "5. P. Smolensky, Parallel Distributed Processing: Volume 1: Foundations, D. E. Rumelhart, J. L. McClelland, Eds. (MIT Press, Cambridge, 1986), pp. 194–281.",
+      "title": "Parallel Distributed Processing: Volume 1: Foundations",
+      "firstAuthor": "Smolensky",
+      "year": 1986,
+      "authorCount": 1
+    },
+    {
+      "id": "01#8",
+      "rawText": "9. G. E. Hinton, S. Osindero, Y. W. Teh, Neural Comput. 18, 1527 (2006).",
+      "title": null,
+      "firstAuthor": "Hinton",
+      "year": 2006,
+      "authorCount": 3
+    },
+    {
+      "id": "01#13",
+      "rawText": "14. S. C. Deerwester, S. T. Dumais, T. K. Landauer, G. W. Furnas, R. A. Harshman, J. Am. Soc. Inf. Sci. 41, 391 (1990).",
+      "title": null,
+      "firstAuthor": "Deerwester",
+      "year": 1990,
+      "authorCount": 5
+    },
+    {
+      "id": "02#2",
+      "rawText": "[BTL13] Yoshua Bengio and Éric Thibodeau-Laufer. Deep generative stochastic networks trainable by backprop. arXiv preprint arXiv:1306.1091, 2013.",
+      "title": "Deep generative stochastic networks trainable by backprop",
+      "firstAuthor": "Bengio",
+      "year": 2013,
+      "authorCount": 2
+    },
+    {
+      "id": "02#4",
+      "rawText": "[DHS10] John Duchi, Elad Hazan, and Yoram Singer. Adaptive subgradient methods for online learning and stochastic optimization. Journal of Machine Learning Research, 12:2121– 2159, 2010.",
+      "title": "Adaptive subgradient methods for online learning and stochastic optimization",
+      "firstAuthor": "Duchi",
+      "year": 2010,
+      "authorCount": 3
+    },
+    {
+      "id": "02#9",
+      "rawText": "[KRL08] Koray Kavukcuoglu, Marc’Aurelio Ranzato, and Yann LeCun. Fast inference in sparse coding algorithms with applications to object recognition. Technical Report CBLL-TR-2008-12-01, Computational and Biological Learning Lab, Courant Institute, NYU, 2008.",
+      "title": "Fast inference in sparse coding algorithms with applications to object recognition",
+      "firstAuthor": "Kavukcuoglu",
+      "year": 2008,
+      "authorCount": 3
+    },
+    {
+      "id": "02#10",
+      "rawText": "[Lin89] Ralph Linsker. An application of the principle of maximum information preservation to linear systems. Morgan Kaufmann Publishers Inc., 1989.",
+      "title": "An application of the principle of maximum information preservation to linear systems",
+      "firstAuthor": "Linsker",
+      "year": 1989,
+      "authorCount": 1
+    },
+    {
+      "id": "02#13",
+      "rawText": "[Row98] Sam Roweis. EM algorithms for PCA and SPCA. Advances in neural information processing systems, pages 626–632, 1998.",
+      "title": "EM algorithms for PCA and SPCA",
+      "firstAuthor": "Roweis",
+      "year": 1998,
+      "authorCount": 1
+    },
+    {
+      "id": "02#15",
+      "rawText": "[SL10] Ruslan Salakhutdinov and Hugo Larochelle. Efficient learning of deep boltzmann machines. In International Conference on Artificial Intelligence and Statistics, pages 693– 700, 2010.",
+      "title": "Efficient learning of deep boltzmann machines",
+      "firstAuthor": "Salakhutdinov",
+      "year": 2010,
+      "authorCount": 2
+    },
+    {
+      "id": "03#12",
+      "rawText": "[13] Gutmann, M. and Hyvarinen, A. (2010). Noise-contrastive estimation: A new estimation principle for unnormalized statistical models. In AISTATS’2010.",
+      "title": "Noise-contrastive estimation: A new estimation principle for unnormalized statistical models",
+      "firstAuthor": "Gutmann",
+      "year": 2010,
+      "authorCount": 2
+    },
+    {
+      "id": "03#13",
+      "rawText": "[14] Hinton, G., Deng, L., Dahl, G. E., Mohamed, A., Jaitly, N., Senior, A., Vanhoucke, V., Nguyen, P., Sainath, T., and Kingsbury, B. (2012a). Deep neural networks for acoustic modeling in speech recognition. IEEE Signal Processing Magazine, 29(6), 82–97.",
+      "title": "Deep neural networks for acoustic modeling in speech recognition",
+      "firstAuthor": "Hinton",
+      "year": 2012,
+      "authorCount": 10
+    },
+    {
+      "id": "03#16",
+      "rawText": "[17] Hinton, G. E., Srivastava, N., Krizhevsky, A., Sutskever, I., and Salakhutdinov, R. (2012b). Improving neural networks by preventing co-adaptation of feature detectors. Technical report, arXiv:1207.0580.",
+      "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+      "firstAuthor": "Hinton",
+      "year": 2012,
+      "authorCount": 5
+    },
+    {
+      "id": "03#17",
+      "rawText": "[18] Hyvärinen, A. (2005). Estimation of non-normalized statistical models using score matching. J. Machine Learning Res., 6.",
+      "title": "Estimation of non-normalized statistical models using score matching",
+      "firstAuthor": "Hyvärinen",
+      "year": 2005,
+      "authorCount": 1
+    },
+    {
+      "id": "03#23",
+      "rawText": "[24] Rezende, D. J., Mohamed, S., and Wierstra, D. (2014). Stochastic backpropagation and approximate inference in deep generative models. Technical report, arXiv:1401.4082.",
+      "title": "Stochastic backpropagation and approximate inference in deep generative models",
+      "firstAuthor": "Rezende",
+      "year": 2014,
+      "authorCount": 3
+    },
+    {
+      "id": "03#25",
+      "rawText": "[26] Salakhutdinov, R. and Hinton, G. E. (2009). Deep Boltzmann machines. In AISTATS’2009, pages 448– 455.",
+      "title": "Deep Boltzmann machines",
+      "firstAuthor": "Salakhutdinov",
+      "year": 2009,
+      "authorCount": 2
+    },
+    {
+      "id": "04#5",
+      "rawText": "[6] Francois Chollet. Xception: Deep learning with depthwise separable convolutions. arXiv preprint arXiv:1610.02357, 2016.",
+      "title": "Xception: Deep learning with depthwise separable convolutions",
+      "firstAuthor": "Chollet",
+      "year": 2016,
+      "authorCount": 1
+    },
+    {
+      "id": "04#9",
+      "rawText": "[10] Alex Graves. Generating sequences with recurrent neural networks. arXiv preprint arXiv:1308.0850, 2013.",
+      "title": "Generating sequences with recurrent neural networks",
+      "firstAuthor": "Graves",
+      "year": 2013,
+      "authorCount": 1
+    },
+    {
+      "id": "04#15",
+      "rawText": "[16] Łukasz Kaiser and Samy Bengio. Can active memory replace attention? In Advances in Neural Information Processing Systems, (NIPS), 2016.",
+      "title": "Can active memory replace attention?",
+      "firstAuthor": "Kaiser",
+      "year": 2016,
+      "authorCount": 2
+    },
+    {
+      "id": "04#17",
+      "rawText": "[18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord, Alex Graves, and Koray Kavukcuoglu. Neural machine translation in linear time. arXiv preprint arXiv:1610.10099v2, 2017.",
+      "title": "Neural machine translation in linear time",
+      "firstAuthor": "Kalchbrenner",
+      "year": 2017,
+      "authorCount": 6
+    },
+    {
+      "id": "04#23",
+      "rawText": "[24] Minh-Thang Luong, Hieu Pham, and Christopher D Manning. Effective approaches to attention-based neural machine translation. arXiv preprint arXiv:1508.04025, 2015.",
+      "title": "Effective approaches to attention-based neural machine translation",
+      "firstAuthor": "Luong",
+      "year": 2015,
+      "authorCount": 3
+    },
+    {
+      "id": "04#24",
+      "rawText": "[25] Mitchell P Marcus, Mary Ann Marcinkiewicz, and Beatrice Santorini. Building a large annotated corpus of english: The penn treebank. Computational linguistics, 19(2):313–330, 1993.",
+      "title": "Building a large annotated corpus of english: The penn treebank",
+      "firstAuthor": "Marcus",
+      "year": 1993,
+      "authorCount": 3
+    },
+    {
+      "id": "05#5",
+      "rawText": "[6] Xi Chen, Yan Duan, Rein Houthooft, John Schulman, Ilya Sutskever, and Pieter Abbeel. Infogan: Interpretable representation learning by information maximizing generative adversarial nets. CoRR, abs/1606.03657, 2016.",
+      "title": "Infogan: Interpretable representation learning by information maximizing generative adversarial nets",
+      "firstAuthor": "Chen",
+      "year": 2016,
+      "authorCount": 6
+    },
+    {
+      "id": "05#9",
+      "rawText": "[10] Laurent Dinh, Jascha Sohl-Dickstein, and Samy Bengio. Density estimation using real nvp. arXiv preprint arXiv:1605.08803, 2016.",
+      "title": "Density estimation using real nvp",
+      "firstAuthor": "Dinh",
+      "year": 2016,
+      "authorCount": 3
+    },
+    {
+      "id": "05#11",
+      "rawText": "[12] Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. Generative adversarial nets. In Advances in neural information processing systems, pages 2672–2680, 2014.",
+      "title": "Generative adversarial nets",
+      "firstAuthor": "Goodfellow",
+      "year": 2014,
+      "authorCount": 8
+    },
+    {
+      "id": "05#18",
+      "rawText": "[19] Eric Jang, Shixiang Gu, and Ben Poole. Categorical reparameterization with gumbel-softmax. arXiv preprint arXiv:1611.01144, 2016.",
+      "title": "Categorical reparameterization with gumbel-softmax",
+      "firstAuthor": "Jang",
+      "year": 2016,
+      "authorCount": 3
+    },
+    {
+      "id": "05#38",
+      "rawText": "[39] Pascal Vincent, Hugo Larochelle, Isabelle Lajoie, Yoshua Bengio, and Pierre-Antoine Manzagol. Stacked denoising autoencoders: Learning useful representations in a deep network with a local denoising criterion. Journal of Machine Learning Research, 11(Dec):3371–3408, 2010.",
+      "title": "Stacked denoising autoencoders: Learning useful representations in a deep network with a local denoising criterion",
+      "firstAuthor": "Vincent",
+      "year": 2010,
+      "authorCount": 5
+    },
+    {
+      "id": "05#40",
+      "rawText": "[41] Junichi Yamagishi. English multi-speaker corpus for cstr voice cloning toolkit. URL http://homepages. inf. ed. ac. uk/jyamagis/page3/page58/page58. html, 2012.",
+      "title": "English multi-speaker corpus for cstr voice cloning toolkit",
+      "firstAuthor": "Yamagishi",
+      "year": 2012,
+      "authorCount": 1
+    },
+    {
+      "id": "06#6",
+      "rawText": "[BES10] Stefano Baccianella, Andrea Esuli, and Fabrizio Sebastiani. Sentiwordnet 3.0: an enhanced lexical resource for sentiment analysis and opinion mining. In Lrec, volume 10, pages 2200–2204, 2010.",
+      "title": "Sentiwordnet 3.0: an enhanced lexical resource for sentiment analysis and opinion mining",
+      "firstAuthor": "Baccianella",
+      "year": 2010,
+      "authorCount": 3
+    },
+    {
+      "id": "06#70",
+      "rawText": "[Lin20] Tal Linzen. How can we accelerate progress towards human-like linguistic generalization? arXiv preprint arXiv:2005.00955, 2020.",
+      "title": "How can we accelerate progress towards human-like linguistic generalization?",
+      "firstAuthor": "Linzen",
+      "year": 2020,
+      "authorCount": 1
+    },
+    {
+      "id": "06#82",
+      "rawText": "[MCH+16] Nasrin Mostafazadeh, Nathanael Chambers, Xiaodong He, Devi Parikh, Dhruv Batra, Lucy Vanderwende, Pushmeet Kohli, and James Allen. A corpus and evaluation framework for deeper understanding of commonsense stories. arXiv preprint arXiv:1604.01696, 2016.",
+      "title": "A corpus and evaluation framework for deeper understanding of commonsense stories",
+      "firstAuthor": "Mostafazadeh",
+      "year": 2016,
+      "authorCount": 8
+    },
+    {
+      "id": "06#125",
+      "rawText": "[SS20] Timo Schick and Hinrich Schütze. Exploiting cloze questions for few-shot text classification and natural language inference. arXiv preprint arXiv:2001.07676, 2020.",
+      "title": "Exploiting cloze questions for few-shot text classification and natural language inference",
+      "firstAuthor": "Schick",
+      "year": 2020,
+      "authorCount": 2
+    },
+    {
+      "id": "06#134",
+      "rawText": "[WPN+19] Alex Wang, Yada Pruksachatkun, Nikita Nangia, Amanpreet Singh, Julian Michael, Felix Hill, Omer Levy, and Samuel Bowman. Superglue: A stickier benchmark for general-purpose language understanding systems. In Advances in Neural Information Processing Systems, pages 3261–3275, 2019.",
+      "title": "Superglue: A stickier benchmark for general-purpose language understanding systems",
+      "firstAuthor": "Wang",
+      "year": 2019,
+      "authorCount": 8
+    },
+    {
+      "id": "06#138",
+      "rawText": "[YDY+19] Zhilin Yang, Zihang Dai, Yiming Yang, Jaime Carbonell, Ruslan Salakhutdinov, and Quoc V. Le. XLNet: Generalized autoregressive pretraining for language understanding. arXiv preprint arXiv:1906.08237, 2019.",
+      "title": "XLNet: Generalized autoregressive pretraining for language understanding",
+      "firstAuthor": "Yang",
+      "year": 2019,
+      "authorCount": 6
+    },
+    {
+      "id": "07#13",
+      "rawText": "[14] Ian Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, and Yoshua Bengio. Generative adversarial nets. In Advances in Neural Information Processing Systems, pages 2672–2680, 2014.",
+      "title": "Generative adversarial nets",
+      "firstAuthor": "Goodfellow",
+      "year": 2014,
+      "authorCount": 8
+    },
+    {
+      "id": "07#19",
+      "rawText": "[20] Marton Havasi, Robert Peharz, and José Miguel Hernández-Lobato. Minimal random code learning: Getting bits back from compressed model parameters. In International Conference on Learning Representations, 2019.",
+      "title": "Minimal random code learning: Getting bits back from compressed model parameters",
+      "firstAuthor": "Havasi",
+      "year": 2019,
+      "authorCount": 3
+    },
+    {
+      "id": "07#24",
+      "rawText": "[25] Nal Kalchbrenner, Aaron van den Oord, Karen Simonyan, Ivo Danihelka, Oriol Vinyals, Alex Graves, and Koray Kavukcuoglu. Video pixel networks. In International Conference on Machine Learning, pages 1771–1779, 2017.",
+      "title": "Video pixel networks",
+      "firstAuthor": "Kalchbrenner",
+      "year": 2017,
+      "authorCount": 7
+    },
+    {
+      "id": "07#28",
+      "rawText": "[29] Tero Karras, Miika Aittala, Janne Hellsten, Samuli Laine, Jaakko Lehtinen, and Timo Aila. Training generative adversarial networks with limited data. arXiv preprint arXiv:2006.06676v1, 2020.",
+      "title": "Training generative adversarial networks with limited data",
+      "firstAuthor": "Karras",
+      "year": 2020,
+      "authorCount": 6
+    },
+    {
+      "id": "07#40",
+      "rawText": "[41] Erik Nijkamp, Mitch Hill, Tian Han, Song-Chun Zhu, and Ying Nian Wu. On the anatomy of MCMC-based maximum likelihood learning of energy-based models. arXiv preprint arXiv:1903.12370, 2019.",
+      "title": "On the anatomy of MCMC-based maximum likelihood learning of energy-based models",
+      "firstAuthor": "Nijkamp",
+      "year": 2019,
+      "authorCount": 5
+    },
+    {
+      "id": "07#70",
+      "rawText": "[71] Fisher Yu, Yinda Zhang, Shuran Song, Ari Seff, and Jianxiong Xiao. LSUN: Construction of a large-scale image dataset using deep learning with humans in the loop. arXiv preprint arXiv:1506.03365, 2015.",
+      "title": "LSUN: Construction of a large-scale image dataset using deep learning with humans in the loop",
+      "firstAuthor": "Yu",
+      "year": 2015,
+      "authorCount": 5
+    },
+    {
+      "id": "08#5",
+      "rawText": "Bachman, P., Hjelm, R. D., and Buchwalter, W. Learning representations by maximizing mutual information across views. In Advances in Neural Information Processing Systems, pp. 15535–15545, 2019.",
+      "title": "Learning representations by maximizing mutual information across views",
+      "firstAuthor": "Bachman",
+      "year": 2019,
+      "authorCount": 3
+    },
+    {
+      "id": "08#44",
+      "rawText": "Gan, Z., Chen, Y.-C., Li, L., Zhu, C., Cheng, Y., and Liu, J. Large-scale adversarial training for vision-and-language representation learning. arXiv preprint arXiv:2006.06195, 2020.",
+      "title": "Large-scale adversarial training for vision-and-language representation learning",
+      "firstAuthor": "Gan",
+      "year": 2020,
+      "authorCount": 6
+    },
+    {
+      "id": "08#101",
+      "rawText": "Larochelle, H., Erhan, D., and Bengio, Y. Zero-data learning of new tasks. 2008.",
+      "title": "Zero-data learning of new tasks",
+      "firstAuthor": "Larochelle",
+      "year": 2008,
+      "authorCount": 3
+    },
+    {
+      "id": "08#135",
+      "rawText": "Murty, S., Koh, P. W., and Liang, P. Expbert: Representation engineering with natural language explanations. arXiv preprint arXiv:2005.01932, 2020.",
+      "title": "Expbert: Representation engineering with natural language explanations",
+      "firstAuthor": "Murty",
+      "year": 2020,
+      "authorCount": 3
+    },
+    {
+      "id": "08#142",
+      "rawText": "Oord, A. v. d., Li, Y., and Vinyals, O. Representation learning with contrastive predictive coding. arXiv preprint arXiv:1807.03748, 2018.",
+      "title": "Representation learning with contrastive predictive coding",
+      "firstAuthor": "Oord",
+      "year": 2018,
+      "authorCount": 3
+    },
+    {
+      "id": "08#185",
+      "rawText": "Touvron, H., Vedaldi, A., Douze, M., and Jégou, H. Fixing the train-test resolution discrepancy. In Advances in neural information processing systems, pp. 8252–8262, 2019.",
+      "title": "Fixing the train-test resolution discrepancy",
+      "firstAuthor": "Touvron",
+      "year": 2019,
+      "authorCount": 4
+    },
+    {
+      "id": "09#2",
+      "rawText": "[3] Andrew Brock, Jeff Donahue, and Karen Simonyan. Large scale GAN training for high fidelity natural image synthesis. In Int. Conf. Learn. Represent., 2019. 1, 2, 7, 8, 22, 28",
+      "title": "Large scale GAN training for high fidelity natural image synthesis",
+      "firstAuthor": "Brock",
+      "year": 2019,
+      "authorCount": 3
+    },
+    {
+      "id": "09#41",
+      "rawText": "[42] Tero Karras, Samuli Laine, Miika Aittala, Janne Hellsten, Jaakko Lehtinen, and Timo Aila. Analyzing and improving the image quality of stylegan. CoRR, abs/1912.04958, 2019. 2, 6, 28",
+      "title": "Analyzing and improving the image quality of stylegan",
+      "firstAuthor": "Karras",
+      "year": 2019,
+      "authorCount": 6
+    },
+    {
+      "id": "09#53",
+      "rawText": "[54] Lars M. Mescheder. On the convergence properties of GAN training. CoRR, abs/1801.04406, 2018. 3",
+      "title": "On the convergence properties of GAN training",
+      "firstAuthor": "Mescheder",
+      "year": 2018,
+      "authorCount": 1
+    },
+    {
+      "id": "09#82",
+      "rawText": "[83] Kihyuk Sohn, Honglak Lee, and Xinchen Yan. Learning structured output representation using deep conditional generative models. In C. Cortes, N. Lawrence, D. Lee, M. Sugiyama, and R. Garnett, editors, Advances in Neural Information Processing Systems, volume 28. Curran Associates, Inc., 2015. 4",
+      "title": "Learning structured output representation using deep conditional generative models",
+      "firstAuthor": "Sohn",
+      "year": 2015,
+      "authorCount": 3
+    },
+    {
+      "id": "09#86",
+      "rawText": "[87] Wei Sun and Tianfu Wu. Learning layout and style reconfigurable gans for controllable image synthesis. CoRR, abs/2003.11571, 2020. 22, 27",
+      "title": "Learning layout and style reconfigurable gans for controllable image synthesis",
+      "firstAuthor": "Sun",
+      "year": 2020,
+      "authorCount": 2
+    },
+    {
+      "id": "09#108",
+      "rawText": "[109] Yufan Zhou, Ruiyi Zhang, Changyou Chen, Chunyuan Li, Chris Tensmeyer, Tong Yu, Jiuxiang Gu, Jinhui Xu, and Tong Sun. LAFITE: towards language-free training for text-to-image generation. CoRR, abs/2111.13792, 2021. 6, 7, 16",
+      "title": "LAFITE: towards language-free training for text-to-image generation",
+      "firstAuthor": "Zhou",
+      "year": 2021,
+      "authorCount": 9
+    },
+    {
+      "id": "10#24",
+      "rawText": "Dhamala, J., Sun, T., Kumar, V., Krishna, S., Pruksachatkun, Y., Chang, K.-W., and Gupta, R. (2021). Bold: Dataset and metrics for measuring biases in open-ended language generation. In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, pages 862–872.",
+      "title": "Bold: Dataset and metrics for measuring biases in open-ended language generation",
+      "firstAuthor": "Dhamala",
+      "year": 2021,
+      "authorCount": 7
+    },
+    {
+      "id": "10#37",
+      "rawText": "Kenton, Z., Everitt, T., Weidinger, L., Gabriel, I., Mikulik, V., and Irving, G. (2021). Alignment of language agents. arXiv preprint arXiv:2103.14659.",
+      "title": "Alignment of language agents",
+      "firstAuthor": "Kenton",
+      "year": 2021,
+      "authorCount": 6
+    },
+    {
+      "id": "10#48",
+      "rawText": "Liu, H., Dacon, J., Fan, W., Liu, H., Liu, Z., and Tang, J. (2019). Does gender matter? towards fairness in dialogue systems. arXiv preprint arXiv:1910.10486.",
+      "title": "Does gender matter? towards fairness in dialogue systems",
+      "firstAuthor": "Liu",
+      "year": 2019,
+      "authorCount": 6
+    },
+    {
+      "id": "10#68",
+      "rawText": "Sheng, E., Chang, K.-W., Natarajan, P., and Peng, N. (2019). The woman worked as a babysitter: On biases in language generation. arXiv preprint arXiv:1909.01326.",
+      "title": "The woman worked as a babysitter: On biases in language generation",
+      "firstAuthor": "Sheng",
+      "year": 2019,
+      "authorCount": 4
+    },
+    {
+      "id": "10#77",
+      "rawText": "Vig, J., Gehrmann, S., Belinkov, Y., Qian, S., Nevo, D., Singer, Y., and Shieber, S. M. (2020). Investigating gender bias in language models using causal mediation analysis. In NeurIPS.",
+      "title": "Investigating gender bias in language models using causal mediation analysis",
+      "firstAuthor": "Vig",
+      "year": 2020,
+      "authorCount": 7
+    },
+    {
+      "id": "10#80",
+      "rawText": "Wei, J., Bosma, M., Zhao, V. Y., Guu, K., Yu, A. W., Lester, B., Du, N., Dai, A. M., and Le, Q. V. (2021). Finetuned language models are zero-shot learners. arXiv preprint arXiv:2109.01652.",
+      "title": "Finetuned language models are zero-shot learners",
+      "firstAuthor": "Wei",
+      "year": 2021,
+      "authorCount": 9
+    }
+  ],
+  "citations": [
+    "03>02",
+    "05>01",
+    "05>02",
+    "05>03",
+    "06>04",
+    "07>02",
+    "07>03",
+    "07>04",
+    "08>04",
+    "08>06",
+    "09>02",
+    "09>03",
+    "09>04",
+    "09>05",
+    "09>07",
+    "10>06"
+  ]
+}
